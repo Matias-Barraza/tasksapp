@@ -1,0 +1,252 @@
+{
+  "info": {
+    "_postman_id": "1a70e325-5324-46c9-90c2-7c1e485dd292",
+    "name": "taskApp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "31252421"
+  },
+  "item": [
+    {
+      "name": "taskLists",
+      "item": [
+        {
+          "name": "findAll",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists",
+              "host": [
+                "{{local}}task-lists"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists/2",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"tasks home\",\r\n    \"description\": \"read books\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}task-lists",
+              "host": [
+                "{{local}}task-lists"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"5\",\r\n    \"title\": \"task5\",\r\n    \"description\": \"write books? sure\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}task-lists/5",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists/1",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "tasks",
+      "item": [
+        {
+          "name": "findAll",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists/2/tasks",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2",
+                "tasks"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists/2/tasks/4",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2",
+                "tasks",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"Finish backend API\",\r\n    \"description\": \"Complete REST endpoints\",\r\n    \"dueDate\": \"2026-03-19T01:10:41.050452\",\r\n    \"priority\": \"HIGH\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}task-lists/2/tasks",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2",
+                "tasks"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": 3,\r\n    \"title\": \"Finish backend APIIII\",\r\n    \"description\": \"Complete REST endpoints\",\r\n    \"dueDate\": \"2026-03-25T01:10:41.050452\",\r\n    \"priority\": \"HIGH\",\r\n    \"status\": \"OPEN\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{local}}task-lists/2/tasks/3",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2",
+                "tasks",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{local}}task-lists/2/tasks/3",
+              "host": [
+                "{{local}}task-lists"
+              ],
+              "path": [
+                "2",
+                "tasks",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
