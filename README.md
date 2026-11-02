@@ -1,4 +1,4 @@
-# 🚀 TasksApp - Enterprise-Grade Task Management REST API
+# 🚀 TasksApp - Task Management REST API
 
 ![Java](https://img.shields.io/badge/Java-21-orange?style=flat-square&logo=java)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-brightgreen?style=flat-square&logo=spring)
